@@ -7,7 +7,7 @@ JSONP api using AJAX, interactive page using jQuery UI, etc. All of them helps t
 
 Following are the 5 experiments for this week:
 
-1. Todo list <a href="../experiments/javascript_jquery/1_todo_list.html" target="_blank" >Go to the experiment</a>
+1. Todo list <a href="http://net4.ccs.neu.edu/home/hhwang/experiments/javascript_jquery/1_todo_list.html" target="_blank" >Go to the experiment</a>
 
 2. Sortable table attribute <a href="http://net4.ccs.neu.edu/home/hhwang/experiments/javascript_jquery/2_sortable_table.html" target="_blank" >Go to the experiment</a>
 
