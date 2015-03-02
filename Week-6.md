@@ -8,8 +8,12 @@ convenient libraries for things like parsing parameters, parsing json body, send
 
 See following 5 experiments links:
 
-1. Course add/remove <a></a>
-2. User login
-3. New user register
-4. To-do list
-5. Time management
+1. Course add/remove <a href="http://nodejs-hhwang.rhcloud.com/week6exp1" target="_blank" >Go to the experiment</a>
+
+2. User login <a href="http://nodejs-hhwang.rhcloud.com/week6exp2" target="_blank" >Go to the experiment</a>
+
+3. New user register <a href="http://nodejs-hhwang.rhcloud.com/week6exp3" target="_blank" >Go to the experiment</a>
+
+4. To-do list <a href="http://nodejs-hhwang.rhcloud.com/week6exp4" target="_blank" >Go to the experiment</a>
+
+5. Time management <a href="http://nodejs-hhwang.rhcloud.com/week6exp5" target="_blank" >Go to the experiment</a>
